@@ -484,15 +484,21 @@ function renderResources() {
     const badges = document.createElement('div');
     badges.className = 'card-badges';
     if (section) {
-      badges.appendChild(createBadge(section.shortTitle, 'badge-section'));
+      const sectionBadgeClass =
+        item.sectionId === 'ekb'
+          ? 'badge-highlight-ekb'
+          : item.sectionId === 'promotion'
+            ? 'badge-highlight-promotion'
+            : 'badge-section';
+      badges.appendChild(createBadge(section.shortTitle, sectionBadgeClass));
     }
     badges.appendChild(
       createBadge(getStatusLabel(item.status), `badge-status-${item.status}`)
     );
-    if (item.featuredTag === 'ekb') {
-      badges.appendChild(createBadge('بنك المعرفة EKB', 'badge-highlight-ekb'));
-    } else if (item.featuredTag === 'promotion') {
-      badges.appendChild(createBadge('معايير الترقية', 'badge-highlight-promotion'));
+    if (item.featuredTag === 'ekb' && item.sectionId !== 'ekb') {
+      badges.appendChild(createBadge('مرتبط ببنك المعرفة EKB', 'badge-highlight-ekb'));
+    } else if (item.featuredTag === 'promotion' && item.sectionId !== 'promotion') {
+      badges.appendChild(createBadge('مرتبط بمعايير الترقية', 'badge-highlight-promotion'));
     }
 
     const title = document.createElement('h3');
@@ -576,15 +582,21 @@ function openModal(itemId) {
 
   els.modalBadges.textContent = '';
   if (section) {
-    els.modalBadges.appendChild(createBadge(section.title, 'badge-section'));
+    const modalSecClass =
+      item.sectionId === 'ekb'
+        ? 'badge-highlight-ekb'
+        : item.sectionId === 'promotion'
+          ? 'badge-highlight-promotion'
+          : 'badge-section';
+    els.modalBadges.appendChild(createBadge(section.title, modalSecClass));
   }
   els.modalBadges.appendChild(
     createBadge(getStatusLabel(item.status), `badge-status-${item.status}`)
   );
-  if (item.featuredTag === 'ekb') {
-    els.modalBadges.appendChild(createBadge('مورد بنك المعرفة EKB', 'badge-highlight-ekb'));
-  } else if (item.featuredTag === 'promotion') {
-    els.modalBadges.appendChild(createBadge('معايير الترقية SCU', 'badge-highlight-promotion'));
+  if (item.featuredTag === 'ekb' && item.sectionId !== 'ekb') {
+    els.modalBadges.appendChild(createBadge('مرتبط ببنك المعرفة EKB', 'badge-highlight-ekb'));
+  } else if (item.featuredTag === 'promotion' && item.sectionId !== 'promotion') {
+    els.modalBadges.appendChild(createBadge('مرتبط بمعايير الترقية', 'badge-highlight-promotion'));
   }
 
   els.modalTitle.textContent = item.title;

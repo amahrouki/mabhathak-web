@@ -1,0 +1,14 @@
+{
+  "name": "mabhathak-web",
+  "version": "1.0.0",
+  "description": "مبحثك — الدليل العربي التفاعلي للدراسات العليا والبحث العلمي وبنك المعرفة ومعايير الترقية في مصر",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

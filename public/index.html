@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مبحثك — الدليل التفاعلي للدراسات العليا والبحث العلمي في مصر</title>
+  <meta
+    name="description"
+    content="مبحثك: دليلك العربي السريع لبرامج الدراسات العليا، المنح والتمويل البحثي، بنك المعرفة المصري (EKB)، معايير الترقية بالمجلس الأعلى للجامعات، المراكز البحثية، والتدريب المعتمد."
+  />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link" aria-label="العودة إلى الرئيسية — مبحثك">
+        <img src="/favicon.svg" alt="" class="brand-mark" width="38" height="38" />
+        <div class="brand-text">
+          <span class="brand-name">مبحثك</span>
+          <span class="brand-tagline">الدليل البحثي والأكاديمي في مصر</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <div class="updated-meta" id="catalog-updated-badge" aria-live="polite">
+          <span class="updated-meta-label">آخر تحديث للدليل:</span>
+          <strong id="catalog-updated-date">١ يناير ٢٠٢٧</strong>
+        </div>
+
+        <button
+          type="button"
+          class="favorites-header-btn"
+          id="favorites-toggle-btn"
+          aria-pressed="false"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span>المفضلة</span>
+          <span class="favorites-count" id="favorites-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="main-content">
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <h1>دليل الباحث المصري في مكان واحد</h1>
+            <p class="hero-lead">
+              ابحث بسرعة في ستة أقسام واضحة بدون تداخل: القبول بالدراسات العليا، المنح والتمويل،
+              <strong>بنك المعرفة المصري (EKB)</strong>، <strong>معايير الترقية</strong>، المراكز البحثية،
+              والمتطلبات الإجرائية — مع حفظ ما يهمك في المفضلة مباشرة على جهازك.
+            </p>
+          </div>
+
+          <div class="search-panel" role="search" aria-label="البحث في دليل مبحثك">
+            <label for="search-input" class="sr-only">ابحث باسم الجامعة أو المنحة أو المعيار</label>
+            <div class="search-input-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="ابحث عن: بنك المعرفة، ترقية، STDF، جامعة القاهرة، التحول الرقمي..."
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="clear-search-btn"
+                class="clear-search-btn hidden"
+                aria-label="مسح نص البحث"
+              >
+                ×
+              </button>
+            </div>
+            <div class="quick-terms" aria-label="كلمات بحث سريعة">
+              <span>اقتراحات سريعة:</span>
+              <button type="button" class="quick-term-btn" data-term="EKB">بنك المعرفة EKB</button>
+              <button type="button" class="quick-term-btn" data-term="ترقية">معايير الترقية</button>
+              <button type="button" class="quick-term-btn" data-term="STDF">تمويل STDF</button>
+              <button type="button" class="quick-term-btn" data-term="التحول الرقمي">التحول الرقمي</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spotlights-grid" id="spotlights-container" aria-label="أبرز موارد الباحث: بنك المعرفة المصري ومعايير الترقية">
+          <!-- Populated from catalog -->
+        </div>
+      </div>
+    </section>
+
+    <section class="sections-strip" aria-label="الأقسام الستة الرئيسية">
+      <div class="container">
+        <div class="sections-header">
+          <h2 class="section-heading">الأقسام الستة</h2>
+          <p class="section-subnote" id="active-section-description">
+            تصفح جميع الموارد أو اختر قسماً محدداً — كل قسم له نطاق واضح بدون تكرار.
+          </p>
+        </div>
+        <nav class="sections-tabs" id="sections-nav" aria-label="التنقل بين الأقسام الستة">
+          <!-- Populated from catalog -->
+        </nav>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-label="الفلاتر ونتائج البحث">
+      <div class="container">
+        <div class="filters-bar" aria-label="فلاتر التصفية">
+          <div class="filter-group">
+            <label for="filter-status" class="filter-label">حالة التقديم</label>
+            <select id="filter-status" class="filter-select">
+              <option value="all">كل الحالات</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-governorate" class="filter-label">المحافظة</label>
+            <select id="filter-governorate" class="filter-select">
+              <option value="all">كل المحافظات</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-stage" class="filter-label">المرحلة الدراسية</label>
+            <select id="filter-stage" class="filter-select">
+              <option value="all">كل المراحل</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sort-select" class="filter-label">الترتيب</label>
+            <select id="sort-select" class="filter-select">
+              <option value="featured">الأهم والأبرز أولاً</option>
+              <option value="updated">الأحدث تحديثاً</option>
+              <option value="open-first">المفتوح للتقديم أولاً</option>
+              <option value="alpha">أبجدياً</option>
+            </select>
+          </div>
+
+          <div class="filter-actions">
+            <button type="button" id="reset-filters-btn" class="btn-secondary">
+              إعادة ضبط
+            </button>
+          </div>
+        </div>
+
+        <div class="results-toolbar">
+          <div class="results-summary" id="results-summary" aria-live="polite">
+            جارٍ تحميل الدليل...
+          </div>
+          <div class="active-chips" id="active-chips" aria-label="الفلاتر المفعّلة حالياً"></div>
+        </div>
+
+        <div class="resources-grid" id="resources-grid">
+          <!-- Cards populated by app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="empty-state" role="status">
+          <h3 id="empty-state-title">لا توجد نتائج مطابقة لبحثك</h3>
+          <p id="empty-state-desc">
+            جرّب تخفيف الفلاتر المختارة أو البحث بكلمات أعم، أو العودة لكل الأقسام.
+          </p>
+          <button type="button" id="empty-reset-btn" class="btn-primary">
+            عرض كل الموارد
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>مبحثك</strong> — دليل إرشادي للباحثين وطلاب الدراسات العليا في مصر.
+        <p class="footer-note">
+          المواعيد والشروط استرشادية ومُراجَعة حسب تاريخ آخر تحديث الموضح على كل بطاقة؛ يُرجى دائماً تأكيد الموعد النهائي من الرابط الرسمي للجهة.
+        </p>
+      </div>
+      <div class="footer-meta">
+        <span>النسخة الأولى التجريبية (v1.0)</span>
+        <span aria-hidden="true">•</span>
+        <span>المفضلة تُحفظ تلقائياً على جهازك</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Resource Detail Modal -->
+  <div
+    class="modal-backdrop hidden"
+    id="detail-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-sheet" id="detail-modal">
+      <div class="modal-header">
+        <div class="modal-badges" id="modal-badges"></div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="modal-close-btn"
+          aria-label="إغلاق نافذة التفاصيل"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-authority" class="modal-authority"></p>
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <dl class="modal-meta-grid" id="modal-meta-grid"></dl>
+
+        <div class="modal-block">
+          <h3>أبرز الشروط والمتطلبات</h3>
+          <ul class="requirements-list" id="modal-requirements"></ul>
+        </div>
+
+        <div class="modal-guidance-box" id="modal-guidance-box">
+          <strong>نصيحة عملية للباحث:</strong>
+          <p id="modal-guidance-text"></p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-favorite-modal" id="modal-favorite-btn" aria-pressed="false">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span id="modal-favorite-label">إضافة إلى المفضلة</span>
+        </button>
+
+        <a
+          href="#"
+          id="modal-official-link"
+          class="btn-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          الانتقال للمصدر الرسمي ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
